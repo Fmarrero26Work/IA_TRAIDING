@@ -1,0 +1,12 @@
+{
+	"folders": [],
+	"settings": {
+		"python-envs.pythonProjects": [
+			{
+				"path": "trading_ia_project",
+				"envManager": "ms-python.python:venv",
+				"packageManager": "ms-python.python:pip"
+			}
+		]
+	}
+}
